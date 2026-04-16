@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "hours": {
+      "type": "number"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Design",
+        "Production",
+        "Admin",
+        "Sales",
+        "Meeting",
+        "Other"
+      ]
+    },
+    "contact_id": {
+      "type": "string"
+    },
+    "billable": {
+      "type": "boolean"
+    }
+  },
+  "required": [],
+  "name": "TimeEntry"
+}
